@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Apology for Tabassum (Tabu) ✨</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins & Dancing Script & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        script: ['Dancing Script', 'cursive'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        blush: {
+                            50: '#fff5f5',
+                            100: '#ffe3e3',
+                            200: '#ffc9c9',
+                            300: '#ffa8a8',
+                            400: '#ff8787',
+                        },
+                        peach: {
+                            50: '#fff8f1',
+                            100: '#ffecd9',
+                            200: '#ffd8b3',
+                            300: '#ffc08a',
+                            400: '#ffa35c',
+                        },
+                        cream: '#fdfaf6',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Soft animated gradient background */
+        body {
+            background: linear-gradient(-45deg, #fff5f5, #ffecd9, #fce7f3, #fff8f1);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Floating ambient shapes */
+        .float-item {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            animation: floatUp linear infinite;
+            opacity: 0.45;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(105vh) rotate(0deg) scale(0.8);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.5;
+            }
+            85% {
+                opacity: 0.5;
+            }
+            100% {
+                transform: translateY(-10vh) rotate(360deg) scale(1.1);
+                opacity: 0;
+            }
+        }
+
+        /* Gentle bounce for the cute apology emoji */
+        @keyframes softBounce {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-8px) scale(1.04); }
+        }
+        .animate-soft-bounce {
+            animation: softBounce 2.8s ease-in-out infinite;
+        }
+
+        /* Button pulse glow */
+        @keyframes glowPulse {
+            0%, 100% { box-shadow: 0 10px 25px -5px rgba(255, 135, 135, 0.5); }
+            50% { box-shadow: 0 15px 30px -3px rgba(255, 135, 135, 0.8); }
+        }
+        .btn-accept {
+            animation: glowPulse 2.5s infinite;
+        }
+
+        /* Smooth transition for the runaway button */
+        #noBtn {
+            transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+            touch-action: none;
+        }
+
+        /* Ticket styling with notched corners */
+        .ticket-card {
+            position: relative;
+            background: linear-gradient(135deg, #ffffff 0%, #fffaf5 100%);
+            border: 2px dashed #ffb5a7;
+        }
+
+        .ticket-notch-left,
+        .ticket-notch-right {
+            position: absolute;
+            top: 52%;
+            transform: translateY(-50%);
+            width: 24px;
+            height: 24px;
+            background-color: #fff2eb;
+            border-radius: 50%;
+            border: 2px dashed #ffb5a7;
+            z-index: 2;
+        }
+
+        .ticket-notch-left {
+            left: -14px;
+            border-left-color: transparent;
+            border-bottom-color: transparent;
+            transform: translateY(-50%) rotate(45deg);
+        }
+
+        .ticket-notch-right {
+            right: -14px;
+            border-right-color: transparent;
+            border-top-color: transparent;
+            transform: translateY(-50%) rotate(45deg);
+        }
+
+        /* Card entrance animation */
+        @keyframes cardPop {
+            0% { opacity: 0; transform: scale(0.92) translateY(20px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .card-pop {
+            animation: cardPop 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Confetti canvas overlay */
+        #confettiCanvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 50;
+        }
+    </style>
+</head>
+<body class="min-h-screen w-full flex items-center justify-center p-4 sm:p-6 font-sans text-stone-700 selection:bg-blush-200">
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Ambient Floating Sparkles & Hearts -->
+    <div id="floatingBackground" aria-hidden="true"></div>
+
+    <!-- Main Container -->
+    <main class="relative z-10 w-full max-w-md mx-auto">
+
+        <!-- ==========================================
+             STAGE 1: INITIAL APOLOGY CARD
+             ========================================== -->
+        <section id="apologyCard" class="card-pop bg-white/85 backdrop-blur-md border border-white/80 rounded-3xl shadow-[0_20px_50px_rgba(255,158,158,0.22)] p-6 sm:p-8 text-center relative overflow-hidden">
+            
+            <!-- Top Decorative Pill Badge -->
+            <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blush-100/80 border border-blush-200/60 text-rose-500 text-xs font-medium tracking-wide uppercase mb-5 shadow-sm">
+                <span>📜</span>
+                <span>Official Creative Apology Petition</span>
+            </div>
+
+            <!-- Cute Animated Illustration / Emoji -->
+            <div class="animate-soft-bounce w-24 h-24 mx-auto mb-4 rounded-full bg-gradient-to-tr from-peach-100 to-blush-100 flex items-center justify-center shadow-inner border border-white relative">
+                <span class="text-5xl select-none" role="img" aria-label="Pleading sorry face">🥺</span>
+                <span class="absolute -top-1 -right-1 text-xl animate-pulse">✨</span>
+                <span class="absolute bottom-1 -left-1 text-lg">🤍</span>
+            </div>
+
+            <!-- Heading -->
+            <h1 class="font-serif text-2xl sm:text-3xl font-semibold text-stone-800 mb-2 leading-tight">
+                Dear <span class="text-rose-500 italic">Tabassum</span>
+            </h1>
+            <p class="font-script text-2xl text-amber-500 mb-4">(aka Tabu ✨)</p>
+
+            <!-- Apology Message incorporating the meaning of Tabassum -->
+            <div class="bg-peach-50/70 border border-peach-100 rounded-2xl p-4 sm:p-5 mb-5 text-sm sm:text-[15px] leading-relaxed text-stone-600 text-left shadow-sm">
+                <p class="mb-2.5">
+                    Since your name literally means <span class="font-semibold text-rose-500 bg-rose-50 px-1.5 py-0.5 rounded-md">"smile"</span>, it's basically my job to bring one to your face—not make fun of you!
+                </p>
+                <p>
+                    You demanded a creative apology, so here it is: <span class="font-medium text-stone-800">I'm genuinely sorry, Tabu.</span> Friends don't roast friends... well, at least not without offering a peace treaty.
+                </p>
+            </div>
+
+            <!-- Dynamic Plea Message (updates when she tries to click "No") -->
+            <p id="pleaMessage" class="h-6 text-xs sm:text-sm font-medium text-rose-500 transition-opacity duration-300 mb-4 opacity-0">
+                Wait, think about the panipuri!
+            </p>
+
+            <!-- Action Buttons Area -->
+            <div id="buttonZone" class="relative flex flex-col sm:flex-row items-center justify-center gap-3 min-h-[110px] sm:min-h-[60px] w-full">
+                <!-- Primary Accept Button -->
+                <button 
+                    id="acceptBtn"
+                    type="button"
+                    class="btn-accept w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-r from-rose-400 via-pink-400 to-orange-300 text-white font-semibold text-sm sm:text-base shadow-lg hover:scale-[1.03] active:scale-[0.97] transition-transform duration-200 cursor-pointer z-20 flex items-center justify-center gap-2"
+                >
+                    <span>Accept Apology</span>
+                    <span>💖</span>
+                </button>
+
+                <!-- Secondary Runaway Button -->
+                <button 
+                    id="noBtn"
+                    type="button"
+                    class="px-5 py-3 rounded-2xl bg-stone-100 hover:bg-stone-200 text-stone-500 font-medium text-sm border border-stone-200/80 shadow-sm cursor-pointer z-10 select-none"
+                >
+                    No, still mad
+                </button>
+            </div>
+
+            <!-- Subtle Footer Note -->
+            <p class="mt-6 text-[11px] text-stone-400 tracking-wide">
+                Signed & submitted with maximum regret by <span class="font-medium text-stone-500">Deep</span> ✍️
+            </p>
+        </section>
+
+        <!-- ==========================================
+             STAGE 2: ACCEPTED / PANIPURI VOUCHER
+             ========================================== -->
+        <section id="acceptedCard" class="hidden bg-white/90 backdrop-blur-md border border-white rounded-3xl shadow-[0_25px_60px_rgba(255,163,92,0.28)] p-6 sm:p-8 text-center relative overflow-hidden">
+            
+            <!-- Success Header -->
+            <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-gradient-to-tr from-amber-100 to-rose-100 flex items-center justify-center shadow-sm animate-soft-bounce">
+                <span class="text-3xl">🎉</span>
+            </div>
+
+            <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-stone-800 mb-1">
+                Apology Accepted!
+            </h2>
+            <p class="font-script text-2xl sm:text-3xl text-rose-500 mb-5">
+                Keep that Tabassum ✨
+            </p>
+
+            <!-- Ticket-Style Official Panipuri Treat Voucher -->
+            <div class="ticket-card rounded-2xl p-5 text-left shadow-md mb-6 overflow-hidden">
+                <!-- Decorative Ticket Notches -->
+                <div class="ticket-notch-left hidden sm:block"></div>
+                <div class="ticket-notch-right hidden sm:block"></div>
+
+                <!-- Ticket Header -->
+                <div class="flex items-center justify-between border-b border-dashed border-rose-200 pb-3 mb-4">
+                    <div>
+                        <span class="inline-block text-[10px] font-bold uppercase tracking-widest text-amber-600 bg-amber-100/80 px-2 py-0.5 rounded-full mb-1">
+                            Official Peace Treaty
+                        </span>
+                        <h3 class="text-lg font-bold text-stone-800 leading-snug">
+                            Panipuri Treat Voucher
+                        </h3>
+                    </div>
+                    <div class="text-4xl select-none" title="Panipuri!">
+                        🥟
+                    </div>
+                </div>
+
+                <!-- Highlight Subtitle -->
+                <div class="bg-gradient-to-r from-rose-50 to-amber-50 rounded-xl p-3 text-center border border-rose-100 mb-4">
+                    <p class="text-sm font-semibold text-rose-600">
+                        A Panipuri Treat is officially on me!
+                    </p>
+                </div>
+
+                <!-- Ticket Details Grid -->
+                <div class="space-y-2.5 text-xs sm:text-sm">
+                    <div class="flex justify-between items-start gap-2">
+                        <span class="text-stone-400 font-medium shrink-0">Redeemable by:</span>
+                        <span class="text-stone-700 font-semibold text-right">Tabassum (Tabu)</span>
+                    </div>
+                    <div class="flex justify-between items-start gap-2">
+                        <span class="text-stone-400 font-medium shrink-0">Issued for:</span>
+                        <span class="text-stone-700 text-right">Surviving my terrible joke</span>
+                    </div>
+                    <div class="flex justify-between items-start gap-2">
+                        <span class="text-stone-400 font-medium shrink-0">Perk:</span>
+                        <span class="text-stone-700 text-right">Unlimited plates <span class="text-[11px] text-stone-400">(terms & spice levels apply)</span></span>
+                    </div>
+                    <div class="flex justify-between items-center pt-2 border-t border-dashed border-rose-200/80">
+                        <span class="text-stone-400 font-medium">Status:</span>
+                        <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700 font-semibold text-xs">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                            Unlocked & Valid Anytime
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Screenshot Prompt -->
+            <div class="bg-blush-50/80 rounded-xl p-3 mb-5 border border-blush-100 flex items-center justify-center gap-2 text-xs sm:text-sm text-rose-600 font-medium">
+                <span>📸</span>
+                <span>Take a screenshot & send it back to claim!</span>
+            </div>
+
+            <!-- Replay Confetti Button -->
+            <button 
+                id="replayBtn"
+                type="button"
+                class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-white hover:bg-peach-50 text-stone-600 font-medium text-sm border border-stone-200 shadow-sm hover:shadow transition-all active:scale-95 cursor-pointer"
+            >
+                <span>🎊</span>
+                <span>Replay Confetti</span>
+            </button>
+        </section>
+
+    </main>
+
+    <script>
+        /* ==========================================
+           1. AMBIENT FLOATING HEARTS & SPARKLES
+           ========================================== */
+        const floatingBg = document.getElementById('floatingBackground');
+        const symbols = ['✨', '🤍', '🌸', '💫', '🥟', '💖'];
+
+        function createFloatingElements() {
+            const count = 14;
+            for (let i = 0; i < count; i++) {
+                const el = document.createElement('span');
+                el.classList.add('float-item');
+                el.textContent = symbols[i % symbols.length];
+                el.style.left = Math.random() * 96 + 'vw';
+                el.style.fontSize = (Math.random() * 14 + 14) + 'px';
+                el.style.animationDuration = (Math.random() * 10 + 12) + 's';
+                el.style.animationDelay = (Math.random() * 10) + 's';
+                floatingBg.appendChild(el);
+            }
+        }
+        createFloatingElements();
+
+        /* ==========================================
+           2. PLAYFUL RUNAWAY "NO" BUTTON LOGIC
+           ========================================== */
+        const noBtn = document.getElementById('noBtn');
+        const acceptBtn = document.getElementById('acceptBtn');
+        const pleaMessage = document.getElementById('pleaMessage');
+        const apologyCard = document.getElementById('apologyCard');
+        const acceptedCard = document.getElementById('acceptedCard');
+        const replayBtn = document.getElementById('replayBtn');
+
+        const pleaTexts = [
+            "Wait, think about the panipuri! 🥟",
+            "Are you sure, Tabu? 🥺",
+            "Nice try! Keep that Tabassum ✨",
+            "Button broken, try the other one! 😉",
+            "Come on, unlimited plates! 🙏",
+            "Still mad? That's illegal now! 😅"
+        ];
+        let pleaIndex = 0;
+
+        function moveNoButton(e) {
+            if (e) {
+                e.preventDefault();
+                e.stopPropagation();
+            }
+
+            // Show and cycle funny plea message
+            pleaMessage.textContent = pleaTexts[pleaIndex % pleaTexts.length];
+            pleaMessage.classList.remove('opacity-0');
+            pleaMessage.classList.add('opacity-100');
+            pleaIndex++;
+
+            // Switch to absolute positioning inside the card so it stays nicely contained
+            const cardRect = apologyCard.getBoundingClientRect();
+            const btnRect = noBtn.getBoundingClientRect();
+
+            // Safe padding inside the card
+            const padding = 20;
+            const maxX = Math.max(padding, cardRect.width - btnRect.width - padding);
+            const maxY = Math.max(padding, cardRect.height - btnRect.height - padding);
+
+            // Calculate a new random spot inside the apology card
+            const randomX = Math.floor(Math.random() * (maxX - padding)) + padding;
+            const randomY = Math.floor(Math.random() * (maxY - padding)) + padding;
+
+            noBtn.style.position = 'absolute';
+            noBtn.style.left = `${randomX}px`;
+            noBtn.style.top = `${randomY}px`;
+            noBtn.style.zIndex = '30';
+
+            // Slightly scale down No button and slightly boost Accept button for extra playfulness
+            const scaleNo = Math.max(0.75, 1 - pleaIndex * 0.04);
+            noBtn.style.transform = `scale(${scaleNo})`;
+        }
+
+        // Trigger dodge on mouse hover, touch start, and click
+        noBtn.addEventListener('mouseenter', moveNoButton);
+        noBtn.addEventListener('touchstart', moveNoButton, { passive: false });
+        noBtn.addEventListener('click', moveNoButton);
+
+        /* ==========================================
+           3. ACCEPT APOLOGY TRANSITION
+           ========================================== */
+        acceptBtn.addEventListener('click', () => {
+            // Hide apology card
+            apologyCard.classList.add('hidden');
+
+            // Show accepted card with smooth pop animation
+            acceptedCard.classList.remove('hidden');
+            acceptedCard.classList.add('card-pop');
+
+            // Fire celebratory confetti!
+            launchConfetti();
+        });
+
+        replayBtn.addEventListener('click', () => {
+            launchConfetti();
+        });
+
+        /* ==========================================
+           4. LIVELY CANVAS CONFETTI ENGINE
+           ========================================== */
+        const canvas = document.getElementById('confettiCanvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        let animationFrameId = null;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        const confettiColors = [
+            '#ff758f', '#ffb5a7', '#fcd5ce', '#ffd166',
+            '#06d6a0', '#a2d2ff', '#ff9f1c', '#f472b6'
+        ];
+
+        function launchConfetti() {
+            particles = [];
+            const particleCount = 130;
+
+            for (let i = 0; i < particleCount; i++) {
+                // Burst from center-top / two angled cannons
+                const angle = Math.random() * Math.PI * 2;
+                const velocity = Math.random() * 14 + 5;
+                particles.push({
+                    x: canvas.width / 2,
+                    y: canvas.height * 0.42,
+                    vx: Math.cos(angle) * velocity,
+                    vy: Math.sin(angle) * velocity - 5,
+                    size: Math.random() * 8 + 4,
+                    color: confettiColors[Math.floor(Math.random() * confettiColors.length)],
+                    rotation: Math.random() * 360,
+                    rotationSpeed: (Math.random() - 0.5) * 12,
+                    gravity: 0.28,
+                    drag: 0.985,
+                    opacity: 1,
+                    shape: Math.random() > 0.4 ? 'rect' : 'circle'
+                });
+            }
+
+            if (animationFrameId) cancelAnimationFrame(animationFrameId);
+            updateConfetti();
+        }
+
+        function updateConfetti() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            let alive = false;
+
+            for (let i = 0; i < particles.length; i++) {
+                const p = particles[i];
+                p.vx *= p.drag;
+                p.vy *= p.drag;
+                p.vy += p.gravity;
+                p.x += p.vx;
+                p.y += p.vy;
+                p.rotation += p.rotationSpeed;
+
+                if (p.y > canvas.height * 0.85) {
+                    p.opacity -= 0.025;
+                }
+
+                if (p.opacity > 0) {
+                    alive = true;
+                    ctx.save();
+                    ctx.globalAlpha = Math.max(0, p.opacity);
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate((p.rotation * Math.PI) / 180);
+                    ctx.fillStyle = p.color;
+
+                    if (p.shape === 'rect') {
+                        ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+                    } else {
+                        ctx.beginPath();
+                        ctx.arc(0, 0, p.size / 2, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                    ctx.restore();
+                }
+            }
+
+            if (alive) {
+                animationFrameId = requestAnimationFrame(updateConfetti);
+            } else {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+            }
+        }
+    </script>
+</body>
+</html>
